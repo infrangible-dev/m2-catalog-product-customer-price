@@ -1,5 +1,13 @@
 # Changelog
 
+## 4.0.3
+
+### Fixed
+
+- The limit of a price for a single product of a configurable product counts the quantity that is already in the cart.
+- Requires Catalog Product Price Calculation 4.0.3, which sets the right prices in the cart for configurable products,
+  bundle products and products with custom options.
+
 ## 4.0.2
 
 ### Changed

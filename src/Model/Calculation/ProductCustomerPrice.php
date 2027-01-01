@@ -431,7 +431,10 @@ class ProductCustomerPrice extends Base implements CalculationDataInterface
                 continue;
             }
 
-            if ($this->variables->intValue($item->getProduct()->getId()) === $this->getProductId()) {
+            $selectedProduct = $this->priceCalculationHelper->getSelectedProduct($item);
+
+            if ($this->hasProductCalculation($item->getProduct()) ||
+                ($selectedProduct !== null && $this->hasProductCalculation($selectedProduct))) {
                 $qty += (float)$item->getQty();
             }
         }
